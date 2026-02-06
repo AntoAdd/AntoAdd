@@ -4,7 +4,7 @@ I am a **Junior Software Developer** and Computer Science graduate with a strong
 
 ### About Me
 - 🎓 Recently graduated in Computer Science.
-- 💻 Currently focused on mastering **React** and **Full-stack** architectures.
+- 💻 Currently focused on mastering **React** and **Typescript**.
 - 🌱 Deepening my knowledge of **Java** and backend systems.
 
 ### Tech Stack
