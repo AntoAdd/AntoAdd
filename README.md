@@ -3,7 +3,7 @@
 I am a **Junior Software Developer** and Computer Science graduate with a strong interest in Web Development.
 
 ### About Me
-- 🎓 Recently graduated in Computer Science.
+- 🎓 Graduated in Computer Science.
 - 💻 Currently focused on mastering **React** and **Typescript**.
 - 🌱 Deepening my knowledge of **Java** and backend systems.
 
